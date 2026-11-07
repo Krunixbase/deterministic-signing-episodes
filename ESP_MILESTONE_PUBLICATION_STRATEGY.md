@@ -1,17 +1,17 @@
-# **ESP Milestone Publication Strategy (SeedTools Enterprise)**  
+# **ESP Milestone Publication Strategy (SeedTools Enterprise)**
 *(ETH‑ready, deterministic, milestone‑based)*
 
 ## **Purpose**
 
-This document defines the **official publication strategy** for the SeedTools Enterprise ecosystem under ESP funding.  
+This document defines the **official publication strategy** for the SeedTools Enterprise ecosystem under ESP funding.
 It ensures that all releases are:
 
-- deterministic  
-- milestone‑aligned  
-- on‑chain compliant  
-- reproducible  
-- auditable  
-- consistent with ESP expectations  
+- deterministic
+- milestone‑aligned
+- on‑chain compliant
+- reproducible
+- auditable
+- consistent with ESP expectations
 
 ---
 
@@ -19,7 +19,7 @@ It ensures that all releases are:
 
 SeedTools Enterprise follows a strict rule:
 
-> **Public releases occur *after* milestone approval and *after* receiving the on‑chain payment.**
+> **Public milestone releases occur after milestone approval and after receiving the on-chain payment.**
 
 This aligns with ESP’s funding model and protects the project from premature exposure, forks, or misinterpretation before formal acceptance.
 
@@ -61,30 +61,36 @@ This ensures:
 
 After ESP approves the project and releases the first milestone payment:
 
-### **A. Repository becomes public**
-- `seedtools-enterprise` is published  
-- initial release tag is created  
-- documentation becomes public  
-- architecture becomes public  
-- deterministic standards become public  
+### A. Repository Publication Status
+
+The SeedTools Enterprise repository is already publicly available and serves as the public development platform for the ecosystem.
+
+After ESP approval and milestone funding:
+
+- milestone deliverables are published as immutable releases
+- new functionality is released through tagged versions
+- documentation is continuously improved
+- architecture specifications are expanded
+- deterministic standards and APIs are published according to milestone completion
+- reproducibility and verification documentation is included in each milestone release
 
 ### **B. Each milestone → one deterministic release**
 Every milestone must produce:
 
-- a reproducible build  
-- deterministic audit records  
-- deterministic test suite  
-- deterministic documentation  
-- deterministic examples  
-- deterministic verification paths  
+- a reproducible build
+- deterministic audit records
+- deterministic test suite
+- deterministic documentation
+- deterministic examples
+- deterministic verification paths
 
 ### **C. Releases must be immutable**
 Once a milestone release is published:
 
-- no rewriting history  
-- no force‑push  
-- no tag modification  
-- no retroactive changes  
+- no rewriting history
+- no force‑push
+- no tag modification
+- no retroactive changes
 
 ESP requires **immutable reproducibility**.
 
@@ -92,85 +98,85 @@ ESP requires **immutable reproducibility**.
 
 # **5. Detailed Milestone Publication Strategy**
 
-## **Milestone 1 — SeedTools Core (120k)**  
-**Publish:**  
-- deterministic safety engine  
-- deterministic cryptographic primitives  
-- deterministic audit infrastructure  
-- deterministic execution model  
+## **Milestone 1 — SeedTools Core (120k)**
+**Publish:**
+- deterministic safety engine
+- deterministic cryptographic primitives
+- deterministic audit infrastructure
+- deterministic execution model
 
-**Release Tag:**  
+**Release Tag:**
 `v1.0.0-core`
 
 ---
 
-## **Milestone 2 — Deterministic Signing Episodes Phase II (180k)**  
-**Publish:**  
-- multi‑agent deterministic signing  
-- deterministic threshold approval  
-- deterministic replay  
-- deterministic verification toolkit  
+## **Milestone 2 — Deterministic Signing Episodes Phase II (180k)**
+**Publish:**
+- multi‑agent deterministic signing
+- deterministic threshold approval
+- deterministic replay
+- deterministic verification toolkit
 
-**Release Tag:**  
+**Release Tag:**
 `v2.0.0-signing`
 
 ---
 
-## **Milestone 3 — Shamir‑Agent Phase II (90k)**  
-**Publish:**  
-- deterministic threshold workflows  
-- deterministic Shamir reconstruction  
-- deterministic multi‑party authorization  
+## **Milestone 3 — Shamir‑Agent Phase II (90k)**
+**Publish:**
+- deterministic threshold workflows
+- deterministic Shamir reconstruction
+- deterministic multi‑party authorization
 
-**Release Tag:**  
+**Release Tag:**
 `v3.0.0-shamir`
 
 ---
 
-## **Milestone 4 — Krunixbase Ecosystem Integration (160k–250k)**  
-**Publish:**  
-- deterministic CRM  
-- deterministic KSeF connector  
-- deterministic Truth API  
-- deterministic enterprise workflows  
+## **Milestone 4 — Krunixbase Ecosystem Integration (160k–250k)**
+**Publish:**
+- deterministic CRM
+- deterministic KSeF connector
+- deterministic Truth API
+- deterministic enterprise workflows
 
-**Release Tag:**  
+**Release Tag:**
 `v4.0.0-krunixbase`
 
 ---
 
-## **Milestone 5 — Phase III Standardization (80k)**  
-**Publish:**  
-- deterministic standards  
-- deterministic API  
-- deterministic reproducibility guidelines  
-- deterministic verification guidelines  
+## **Milestone 5 — Phase III Standardization (80k)**
+**Publish:**
+- deterministic standards
+- deterministic API
+- deterministic reproducibility guidelines
+- deterministic verification guidelines
 
-**Release Tag:**  
+**Release Tag:**
 `v5.0.0-standardization`
 
 ---
 
 # **6. Communication Strategy**
 
-### **Before funding**
-- no public announcements  
-- no public repo  
-- no public roadmap  
-- no public documentation  
+### Before funding
+- no public funding announcements
+- no public funding negotiations
+- grant strategy remains private
+- budget documentation remains private
+- proprietary implementation details remain private
 
 ### **After funding**
-- publish repo  
-- publish milestone releases  
-- publish deterministic documentation  
-- publish deterministic standards  
-- publish deterministic roadmap  
+- publish milestone releases
+- publish deterministic documentation
+- publish deterministic standards
+- publish deterministic roadmap
 
 ### **After final milestone**
-- publish ecosystem announcement  
-- publish reproducible verification guidelines  
-- publish deterministic API  
-- publish enterprise adoption guide  
+- publish ecosystem announcement
+- publish reproducible verification guidelines
+- publish deterministic API
+- publish enterprise adoption guide
 
 ---
 
@@ -178,13 +184,13 @@ ESP requires **immutable reproducibility**.
 
 Every milestone release must include:
 
-- deterministic build artifacts  
-- deterministic test suite  
-- deterministic audit records  
-- deterministic replay tooling  
-- deterministic verification paths  
-- deterministic documentation  
-- deterministic examples  
+- deterministic build artifacts
+- deterministic test suite
+- deterministic audit records
+- deterministic replay tooling
+- deterministic verification paths
+- deterministic documentation
+- deterministic examples
 
 This ensures **full reproducibility** for ESP reviewers and Ethereum ecosystem adopters.
 
