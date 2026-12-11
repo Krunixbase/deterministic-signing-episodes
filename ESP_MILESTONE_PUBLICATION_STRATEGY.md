@@ -1,9 +1,9 @@
-# **ESP Milestone Publication Strategy (SeedTools Enterprise)**
+# **ESP Milestone Publication Strategy (SeedTools Ecosystem)**
 *(ETH‑ready, deterministic, milestone‑based)*
 
 ## **Purpose**
 
-This document defines the **official publication strategy** for the SeedTools Enterprise ecosystem under ESP funding.
+This document defines the **official publication strategy** for the SeedTools Ecosystem under ESP funding.
 It ensures that all releases are:
 
 - deterministic
@@ -17,7 +17,7 @@ It ensures that all releases are:
 
 # **1. Publication Philosophy**
 
-SeedTools Enterprise follows a strict rule:
+SeedTools Ecosystem follows a strict rule:
 
 > **Public milestone releases occur after milestone approval and after receiving the on-chain payment.**
 
@@ -27,13 +27,13 @@ This aligns with ESP’s funding model and protects the project from premature e
 
 # **2. Publication Timeline Overview**
 
-| **Milestone** | **Module** | **Publication Moment** | **Release Tag** |
-|---------------|------------|------------------------|------------------|
-| Milestone 1 | SeedTools Core | after payment | `v1.0.0-core` |
-| Milestone 2 | Deterministic Signing Episodes Phase II | after payment | `v2.0.0-signing` |
-| Milestone 3 | Shamir‑Agent Phase II | after payment | `v3.0.0-shamir` |
-| Milestone 4 | Krunixbase Ecosystem Integration | after payment | `v4.0.0-krunixbase` |
-| Milestone 5 | Phase III Standardization | after payment | `v5.0.0-standardization` |
+| **Milestone** | **Module**                              | **Publication Moment** | **Release Tag**          |
+| ------------- | --------------------------------------- | ---------------------- | ------------------------ |
+| Milestone 1   | SeedTools Core                          | after payment          | `v1.0.0-core`            |
+| Milestone 2   | Deterministic Signing Episodes Phase II | after payment          | `v2.0.0-signing`         |
+| Milestone 3   | Shamir‑Agent Phase II                   | after payment          | `v3.0.0-shamir`          |
+| Milestone 4   | Krunixbase Ecosystem Integration        | after payment          | `v4.0.0-krunixbase`      |
+| Milestone 5   | Phase III Standardization               | after payment          | `v5.0.0-standardization` |
 
 Each milestone produces a **deterministic, reproducible, auditable release**.
 
@@ -63,7 +63,7 @@ After ESP approves the project and releases the first milestone payment:
 
 ### A. Repository Publication Status
 
-The SeedTools Enterprise repository is already publicly available and serves as the public development platform for the ecosystem.
+The SeedTools Ecosystem repositories are publicly available and serve as the public development platform for the ecosystem.
 
 After ESP approval and milestone funding:
 
@@ -99,7 +99,12 @@ ESP requires **immutable reproducibility**.
 # **5. Detailed Milestone Publication Strategy**
 
 ## **Milestone 1 — SeedTools Core (120k)**
-**Publish:**
+
+Supporting Components:
+- Krunixbase Debugger
+- deterministic diagnostics
+- deterministic validation
+- execution monitoring
 - deterministic safety engine
 - deterministic cryptographic primitives
 - deterministic audit infrastructure
@@ -198,8 +203,8 @@ This ensures **full reproducibility** for ESP reviewers and Ethereum ecosystem a
 
 ## 8. Final Rule
 
-- SeedTools Enterprise public architecture may be published before ESP funding.
-- Grant documentation, funding strategy and proprietary implementation.
+- SeedTools Ecosystem public architecture may be published before ESP funding.
+- Grant documentation, funding strategy and proprietary implementation details remain private.
 - Details remain private until the appropriate milestone publication phase.
 
 ---
