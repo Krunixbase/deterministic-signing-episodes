@@ -109,7 +109,7 @@ Team: single founder / Rust / cryptography / deterministic systems
 
 ## 8. Contact
 
-Email:  krunixbase@gmail.com
-GitHub: https://github.com/Krunixbase/deterministic-signing-episodes
+- Email:  krunixbase@gmail.com
+- GitHub: https://github.com/Krunixbase/deterministic-signing-episodes
 
 ---
