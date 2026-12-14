@@ -141,7 +141,7 @@ A reproducible, deterministic cryptographic standard for Ethereum.
 
 # **Contact**
 
-Email: krunixbase@gmail.com
-GitHub: [https://github.com/Krunixbase/deterministic-signing-episodes](https://github.com/Krunixbase/deterministic-signing-episodes)
+- Email: krunixbase@gmail.com
+- GitHub: [https://github.com/Krunixbase/deterministic-signing-episodes](https://github.com/Krunixbase/deterministic-signing-episodes)
 
 ---
