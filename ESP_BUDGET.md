@@ -97,11 +97,13 @@ Components:
 - Krunixbase Ecosystem Integration
 - Phase III Standardization
 
+```
 Budget: ~630k USD (in ETH)
 Structure: milestone-based, on-chain payments
 Scope: deterministic signatures, threshold workflows, multi-agent coordination, reproducible execution, ecosystem integration
 Timeline: Q1–Q3 2027
 Team: single founder / Rust / cryptography / deterministic systems
+```
 
 ---
 
