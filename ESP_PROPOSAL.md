@@ -197,16 +197,16 @@ The team is ready for Phase IV–V ecosystem integration.
 
 ## **Repository**
 
-GitHub: [https://github.com/Krunixbase/deterministic-signing-episodes](https://github.com/Krunixbase/deterministic-signing-episodes)
-License: MIT
-Documentation: `docs/`
-Release: v0.1.0
+- GitHub: [https://github.com/Krunixbase/deterministic-signing-episodes](https://github.com/Krunixbase/deterministic-signing-episodes)
+- License: MIT
+- Documentation: `docs/`
+- Release: v0.1.0
 
 ---
 
 ## **Contact**
 
-Email: krunixbase@gmail.com
-Location: Poland
+- Email: krunixbase@gmail.com
+- Location: Poland
 
 ---
