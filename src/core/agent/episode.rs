@@ -3,7 +3,6 @@ use crate::core::shamir;
 use crate::core::zeroize;
 
 /// Deterministic input to a signing episode.
-#[derive(Debug, Clone)]
 pub struct EpisodeInput {
     pub artifact_hash: String,
     pub shares: Vec<shamir::Share>,
@@ -18,7 +17,6 @@ pub struct EpisodeMetadata {
 }
 
 /// Deterministic output of a signing episode.
-#[derive(Debug, Clone)]
 pub struct EpisodeOutput {
     pub signature: String,
     pub audit_record: audit::AuditRecord,

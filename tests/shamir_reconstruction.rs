@@ -21,7 +21,7 @@ fn test_shamir_reconstruction_is_deterministic() {
     let secret_2 = reconstruct(&shares_2).expect("reconstruction failed");
 
     // Deterministic representation must match exactly
-    assert_eq!(secret_1.as_repr(), secret_2.as_repr());
+    assert!(secret_1 == secret_2);
 }
 
 /// Reconstruction must fail deterministically when no shares are provided.

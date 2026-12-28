@@ -3,26 +3,37 @@ use zeroize::Zeroize;
 /// A deterministic placeholder representation of a secret share.
 /// Phase I does not implement real Shamir Secret Sharing.
 /// Phase II replaces this with a full deterministic SSS implementation.
-#[derive(Debug, Clone)]
 pub struct Share {
     pub id: u32,
     pub value: String,
 }
 
+impl Drop for Share {
+    fn drop(&mut self) {
+        self.value.zeroize();
+    }
+}
+
 /// Deterministic ephemeral secret reconstructed from shares.
 /// In Phase I this is a simple placeholder.
 /// In Phase II this becomes a real SSS secret.
-#[derive(Debug, Clone)]
 pub struct Secret {
     repr: String,
 }
 
-impl Secret {
-    /// Deterministic representation of the secret for Phase I.
-    pub fn as_repr(&self) -> String {
-        self.repr.clone()
+impl Drop for Secret {
+    fn drop(&mut self) {
+        self.repr.zeroize();
     }
 }
+
+impl PartialEq for Secret {
+    fn eq(&self, other: &Self) -> bool {
+        self.repr == other.repr
+    }
+}
+
+impl Eq for Secret {}
 
 /// Deterministic reconstruction function.
 /// Phase I: placeholder logic
@@ -34,10 +45,18 @@ pub fn reconstruct(shares: &[Share]) -> Result<Secret, String> {
 
     // Phase I deterministic placeholder:
     // Combine share values in a deterministic way.
-    let mut combined = String::new();
+    let capacity: usize = shares
+        .iter()
+        .map(|share| share.id.to_string().len() + 1 + share.value.len() + 1)
+        .sum();
+
+    let mut combined = String::with_capacity(capacity);
 
     for share in shares {
-        combined.push_str(&format!("{}:{};", share.id, share.value));
+        combined.push_str(&share.id.to_string());
+        combined.push(':');
+        combined.push_str(&share.value);
+        combined.push(';');
     }
 
     Ok(Secret { repr: combined })
