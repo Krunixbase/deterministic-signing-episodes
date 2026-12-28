@@ -1,79 +1,87 @@
 # Examples — Deterministic Signing Episodes
 
-The `examples/` directory contains practical, self‑contained examples demonstrating how deterministic signing episodes can be integrated into external systems.  
-Each example is minimal, reproducible, and aligned with the deterministic execution guarantees of the core modules.
+This directory contains examples demonstrating the currently
+implemented capabilities of Deterministic Signing Episodes.
+
+Examples must distinguish implemented Phase I functionality
+from planned cryptographic capabilities.
 
 ---
 
-## 📌 Available Examples
+## Available Examples
 
 ### eth_integration.rs
-A minimal example showing how deterministic signing episodes can be embedded into an Ethereum‑based workflow.
+
+**Status:** Phase I demonstration
 
 This example demonstrates:
-- deterministic episode initialization  
-- ephemeral secret reconstruction  
-- threshold approval logic  
-- deterministic audit record generation  
-- integration with external signing or verification layers  
+
+- deterministic episode execution
+- deterministic placeholder output
+- audit record consistency
+- repeated execution comparison
+- cleanup routine completion reporting
+
+The example uses the existing `Episode::execute()` API.
+
+It does not implement Ethereum transaction signing.
 
 ---
 
-## ▶️ Running the Example
+## Running the Example
 
-To execute the example:
+### From the repository root:
 
 ```bash
 cargo run --example eth_integration
 ```
 
-This will run the deterministic episode pipeline and produce reproducible audit output.
+The example executes two equivalent episodes and compares their deterministic outputs.
 
 ---
 
-## 🧩 What This Example Shows
+## Current Limitations
 
-- how to embed deterministic episodes inside external systems  
-- how to call the agent execution engine  
-- how deterministic Shamir reconstruction works in practice  
-- how audit logs remain consistent across runs  
-- how zeroization is enforced after execution  
+### The Phase I demonstration does not provide:
 
-This example is intentionally minimal and serves as a template for further integrations.
+- real Ethereum transaction signing
+- cryptographic signature generation
+- threshold signing
+- real Shamir Secret Sharing reconstruction
+- cryptographic replay verification
+- production-ready key management
 
----
+The output named signature is a deterministic placeholder, not a cryptographic signature.
 
-## 🔧 Extending Examples
+The zeroized audit field indicates that the cleanup routine completed during successful episode execution.
 
-You can create additional examples by adding new files inside:
-
-```
-examples/
-    your_example.rs
-```
-
-Recommended topics:
-- multi‑agent threshold signing  
-- cross‑chain deterministic workflows  
-- deterministic compliance automation  
-- reproducible audit pipelines  
-- NGO / multi‑organization verification flows  
+It does not prove that every copy of sensitive material has been removed from process memory.
 
 ---
 
-## 📚 Related Documentation
+## Security Notice
 
-- **Architecture**  
-- **Episode Determinism**  
-- **Audit Consistency**  
-- **Shamir Reconstruction**  
+Use synthetic demonstration data only.
 
-These documents explain the deterministic model used in the examples.
+Do not provide real private keys, wallet recovery phrases, production secret shares, or other sensitive cryptographic material.
 
 ---
 
-## 📄 Licensing
+## Future Development
 
-All examples are licensed under **MIT**, consistent with the deterministic‑signing‑episodes core project.
+### Future phases may introduce:
+
+- Ethereum transaction serialization
+- cryptographic signing and verification
+- threshold authorization workflows
+- real Shamir Secret Sharing
+- cryptographic replay verification
+- extended audit records
+
+These capabilities are not implemented by the current example.
 
 ---
+
+## Licensing
+
+The examples follow the repository's MIT license.
