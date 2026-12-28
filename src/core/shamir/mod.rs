@@ -1,3 +1,5 @@
+use zeroize::Zeroize;
+
 /// A deterministic placeholder representation of a secret share.
 /// Phase I does not implement real Shamir Secret Sharing.
 /// Phase II replaces this with a full deterministic SSS implementation.
@@ -43,6 +45,6 @@ pub fn reconstruct(shares: &[Share]) -> Result<Secret, String> {
 
 impl Secret {
     pub fn wipe(&mut self) {
-        self.repr.clear();
+        self.repr.zeroize();
     }
 }

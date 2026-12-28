@@ -9,8 +9,14 @@ fn test_audit_record_is_consistent() {
     let input_1 = EpisodeInput {
         artifact_hash: "artifact_hash_demo".to_string(),
         shares: vec![
-            Share { id: 1, value: "A".to_string() },
-            Share { id: 2, value: "B".to_string() },
+            Share {
+                id: 1,
+                value: "A".to_string(),
+            },
+            Share {
+                id: 2,
+                value: "B".to_string(),
+            },
         ],
         metadata: EpisodeMetadata {
             episode_id: "audit-001".to_string(),
@@ -21,8 +27,14 @@ fn test_audit_record_is_consistent() {
     let input_2 = EpisodeInput {
         artifact_hash: "artifact_hash_demo".to_string(),
         shares: vec![
-            Share { id: 1, value: "A".to_string() },
-            Share { id: 2, value: "B".to_string() },
+            Share {
+                id: 1,
+                value: "A".to_string(),
+            },
+            Share {
+                id: 2,
+                value: "B".to_string(),
+            },
         ],
         metadata: EpisodeMetadata {
             episode_id: "audit-001".to_string(),
@@ -51,9 +63,10 @@ fn test_audit_record_fails_with_empty_signature() {
 
     let input = EpisodeInput {
         artifact_hash: "artifact_hash_demo".to_string(),
-        shares: vec![
-            Share { id: 1, value: "A".to_string() },
-        ],
+        shares: vec![Share {
+            id: 1,
+            value: "A".to_string(),
+        }],
         metadata: EpisodeMetadata {
             episode_id: "audit-002".to_string(),
             description: "audit error test".to_string(),
@@ -66,5 +79,45 @@ fn test_audit_record_fails_with_empty_signature() {
     assert_eq!(
         result.err().unwrap(),
         "cannot create audit record: signature is empty"
+    );
+}
+
+/// AUD-001: Audit record must reflect the episode cleanup lifecycle.
+#[test]
+fn test_audit_zeroization_lifecycle() {
+    let input = EpisodeInput {
+        artifact_hash: "artifact_hash_demo".to_string(),
+        shares: vec![Share {
+            id: 1,
+            value: "A".to_string(),
+        }],
+        metadata: EpisodeMetadata {
+            episode_id: "audit-zeroize-001".to_string(),
+            description: "zeroization lifecycle test".to_string(),
+        },
+    };
+
+    let initial_record =
+        deterministic_signing_episodes::core::audit::create_record(&input, "placeholder-signature")
+            .expect("audit creation failed");
+
+    assert!(
+        !initial_record.zeroized,
+        "AUD-001: audit record claims cleanup before execution"
+    );
+
+    let output = Episode::execute(input);
+
+    assert!(
+        matches!(
+            output.status,
+            deterministic_signing_episodes::core::agent::EpisodeStatus::Success
+        ),
+        "AUD-001: episode execution failed"
+    );
+
+    assert!(
+        output.audit_record.zeroized,
+        "AUD-001: successful episode did not report cleanup completion"
     );
 }

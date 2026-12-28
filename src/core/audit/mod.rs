@@ -46,6 +46,6 @@ pub fn create_record(
         artifact_hash: input.artifact_hash.clone(),
         share_count: input.shares.len(),
         signature_repr: signature.to_string(),
-        zeroized: true, // Episode guarantees zeroization before returning
+        zeroized: false, // Zeroization has not yet been performed.
     })
 }

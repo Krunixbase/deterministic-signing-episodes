@@ -1,3 +1,3 @@
 pub mod episode;
 
-pub use episode::{Episode, EpisodeInput, EpisodeMetadata};
+pub use episode::{Episode, EpisodeInput, EpisodeMetadata, EpisodeStatus};

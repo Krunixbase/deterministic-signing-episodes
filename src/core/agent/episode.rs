@@ -1,5 +1,5 @@
-use crate::core::shamir;
 use crate::core::audit;
+use crate::core::shamir;
 use crate::core::zeroize;
 
 /// Deterministic input to a signing episode.
@@ -99,6 +99,9 @@ impl Episode {
         // 5. Zeroize ephemeral secret
         zeroize::wipe(&mut ephemeral_secret);
 
+        let mut audit_record = audit_record;
+        audit_record.zeroized = true;
+
         // 6. Return deterministic output
         EpisodeOutput {
             signature,
@@ -120,9 +123,10 @@ impl Episode {
         Ok(())
     }
 
-    fn sign(artifact_hash: &str, ephemeral_secret: &shamir::Secret) -> Result<String, String> {
-        // Phase I: placeholder deterministic "signature"
-        // In Phase II/III this becomes a real deterministic cryptographic signature.
-        Ok(format!("sig({}:{})", artifact_hash, ephemeral_secret.as_repr()))
+    fn sign(artifact_hash: &str, _ephemeral_secret: &shamir::Secret) -> Result<String, String> {
+        // Phase I: deterministic placeholder only.
+        // No secret material is included in the public output.
+        // This is NOT a cryptographic signature.
+        Ok(format!("placeholder-signature({})", artifact_hash))
     }
 }
